@@ -20,16 +20,17 @@ I'm a talented learner and currently larping as a software engineer, I pick thin
 | [OpenCrosshair](https://github.com/Tu2525/OpenCrosshair) | A crosshair overlay for Windows games, one 11.3 MB exe. |
 | [arne](https://github.com/Tu2525/arne) | Auto route and effort: sends each prompt to Haiku, Sonnet or Opus at a suitable effort and prices switching before you commit. |
 | safi | A small agent harness for local models, built task by task through reviewed PRs. |
-| [Sonora](https://github.com/sonorahq/sonora) | Open source Rust music client. Four merged PRs, including Spotify Connect and Jam support. |
+| [Sonora](https://github.com/sonorahq/sonora) | Open source Rust music client. Nine merged PRs, including Spotify Connect, Jam support and right-to-left text. |
 | [The Roast Master](https://github.com/Tu2525/cf_ai_TheRoastMaster) | A webcam roast bot on a fully serverless Cloudflare stack. |
 
 More, with write-ups, at [tu2525.github.io](https://tu2525.github.io).
 
 ## Open source
 
-- **[Sonora](https://github.com/sonorahq/sonora)** (native Spotify client, Rust and GPUI): merged [Spotify Connect device support](https://github.com/sonorahq/sonora/pull/895), [instant sync of likes made in other Spotify apps](https://github.com/sonorahq/sonora/pull/905), [joining, starting and sharing Jams](https://github.com/sonorahq/sonora/pull/934) and [autoplay on by default](https://github.com/sonorahq/sonora/pull/935). Right-to-left text rendering is open in [Sonora](https://github.com/sonorahq/sonora/pull/880) and [gpui](https://github.com/sonorahq/gpui/pull/18).
+- **[Sonora](https://github.com/sonorahq/sonora)** (native Spotify client, Rust and GPUI): nine merged PRs, including [Spotify Connect device support](https://github.com/sonorahq/sonora/pull/895), [instant sync of likes made in other Spotify apps](https://github.com/sonorahq/sonora/pull/905), [joining, starting and sharing Jams](https://github.com/sonorahq/sonora/pull/934) and [autoplay on by default](https://github.com/sonorahq/sonora/pull/935). Right-to-left text rendering is also merged, in [Sonora](https://github.com/sonorahq/sonora/pull/880) and [gpui](https://github.com/sonorahq/gpui/pull/18).
 - **[librespot](https://github.com/librespot-org/librespot)** (the open-source Spotify client library): merged [#1786](https://github.com/librespot-org/librespot/pull/1786) so the core passes on dealer messages that carry plain JSON, and opened [#1804](https://github.com/librespot-org/librespot/pull/1804) documenting Spotify's Jam endpoints.
 - **[spotifast](https://github.com/crmne/spotifast)**: opened [#935](https://github.com/crmne/spotifast/pull/935) to start, share and leave a Jam from the device picker.
+- **[wmux](https://github.com/amirlehmam/wmux)** (terminal multiplexer): merged [#478](https://github.com/amirlehmam/wmux/pull/478), custom app-chrome colors through `[appearance.colors]`.
 - **[MeasureIt_ARCH](https://github.com/kevancress/MeasureIt_ARCH)** (Blender drafting addon): opened [#309](https://github.com/kevancress/MeasureIt_ARCH/pull/309) fixing dimension edit overrides.
 
 ## Background
